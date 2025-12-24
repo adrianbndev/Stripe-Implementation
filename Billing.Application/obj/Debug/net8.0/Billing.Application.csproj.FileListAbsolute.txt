@@ -1,0 +1,15 @@
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/bin/Debug/net8.0/Billing.Application.deps.json
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/bin/Debug/net8.0/Billing.Application.dll
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/bin/Debug/net8.0/Billing.Application.pdb
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/bin/Debug/net8.0/Billing.Domain.dll
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/bin/Debug/net8.0/Billing.Domain.pdb
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing.Application.csproj.AssemblyReference.cache
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing.Application.AssemblyInfoInputs.cache
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing.Application.AssemblyInfo.cs
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing.Application.csproj.CoreCompileInputs.cache
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing..2B62A7F8.Up2Date
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing.Application.dll
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/refint/Billing.Application.dll
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/Billing.Application.pdb
+/Users/adri/Documents/Repos/Stripe-Implementation/Billing.Application/obj/Debug/net8.0/ref/Billing.Application.dll
